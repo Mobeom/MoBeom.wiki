@@ -1,2 +1,2 @@
 # MoBeom Wiki
-* code convention
+* [code convention](https://github.com/DongWooE/MoBeom/wiki/Code-Convention)
